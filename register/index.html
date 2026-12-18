@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<title>SAVANT | سجّل لتصلك معلومات الضرائب والمحاسبة | Register for updates</title>
+<meta name="description" content="Choose the tax and accounting information you want from SAVANT. اختر معلومات الضرائب والمحاسبة التي تريد استلامها من SAVANT.">
+<link rel="canonical" href="https://vat.ad/register/">
+<meta name="theme-color" content="#0B0C0A">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='228 124 477.06 477.06'%3E%3Crect x='228' y='124' width='477.06' height='477.06' fill='%230B0C0A'/%3E%3Cpath fill='%23A9B98A' d='M369.41 601.06H228l.47-477.06h181.44c6.14 102.39-21.29 193.22-61.36 284.21-3.4 10.35 11.76 16.94 16.61 7.03C435.32 272.06 560.05 191.46 705.06 124v259.39C583.4 433.14 364.07 423.16 369.41 601.06Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--ground:#0B0C0A;--panel:#131510;--panel-2:#1A1D15;--ink:#F2F2EE;--ink-2:#C9CBC1;--muted:#9A9C92;--olive:#A9B98A;--olive-deep:#7A8C48;--line:rgba(169,185,138,.22);--warn:#E3B778;
+--f-ar:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;--f-en:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;--f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f-ar);font-size:16px;line-height:1.7}
+html[data-lang="en"] body{font-family:var(--f-en)}
+html[data-lang="ar"] [data-l="en"],html[data-lang="en"] [data-l="ar"],[hidden]{display:none!important}
+a{color:var(--olive)}a:hover{color:#C7D4AE}h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}h1,h2,h3{line-height:1.3;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;z-index:20;background:var(--olive);color:#10120C;padding:8px 14px;border-radius:8px}.skip:focus{inset-inline-start:8px}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:16px}.mono{font-family:var(--f-mono);letter-spacing:.04em}
+header{position:sticky;top:0;z-index:5;background:rgba(11,12,10,.94);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;padding-block:14px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}.brand svg{width:30px;height:30px}.brand b{font-family:var(--f-mono);font-size:17px;letter-spacing:.14em;font-weight:500}
+nav{display:flex;gap:22px;margin-inline-start:auto}nav a{color:var(--ink-2);text-decoration:none;font-size:14px}
+.lang{background:none;border:1px solid var(--line);font-size:13px;border-radius:999px;padding:7px 14px;cursor:pointer;min-height:40px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding-block:64px;align-items:start}.intro{position:sticky;top:110px}
+h1{font-size:clamp(30px,4.4vw,48px);font-weight:600}h2{font-size:28px;font-weight:600;margin-bottom:20px}h2.sub{margin-top:48px}h3{font-size:19px;font-weight:600}
+.lead{color:var(--ink-2);font-size:18px;margin-top:20px;max-width:56ch}.lead.small{font-size:15px;color:var(--muted)}.price{margin-top:20px;font-size:20px;font-weight:600;color:var(--olive)}.dl{margin-top:24px}
+main>section{padding-block:56px;border-top:1px solid var(--line)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+.steps{display:flex;gap:8px;list-style:none;margin-bottom:20px}.steps li{flex:1;height:4px;border-radius:4px;background:var(--panel-2);font-size:0}.steps li.on{background:var(--olive)}
+.grid2,.grid3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid3{grid-template-columns:1fr 1fr auto;align-items:end;margin-top:20px;max-width:720px}
+.fld{margin-top:16px}.grid3 .fld{margin:0}.fld label,legend{display:block;font-weight:500;font-size:15px;margin-bottom:6px;padding:0}
+.fld input,.fld select{width:100%;min-height:48px;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px}
+.fld [aria-invalid=true],fieldset.bad .opt{border-color:var(--warn)}
+html[dir=rtl] .fld input[dir=ltr]{text-align:right}
+fieldset{border:0;margin:20px 0 0;padding:0;min-width:0}.hint{color:var(--muted);font-size:14px;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opt{display:flex;gap:10px;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:15px;line-height:1.5}
+.opt:has(input:checked){border-color:var(--olive);background:var(--panel-2)}.opt input{accent-color:var(--olive);width:18px;height:18px;flex-shrink:0;margin:0}.opt:has(:focus-visible){outline:2px solid var(--olive)}
+.consent{margin-top:12px;align-items:flex-start}.consent input{margin-top:3px}.more{margin-top:20px}.more summary{cursor:pointer;color:var(--olive);margin-bottom:12px;min-height:32px}
+.err{color:var(--warn);min-height:26px;margin-top:12px;font-size:15px}.nav{display:flex;gap:12px;margin-block:4px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;background:none}
+.btn-primary{background:var(--olive);color:#10120C}.btn-primary:hover{background:#C2CFA6;color:#10120C}.btn-ghost{border-color:var(--line);color:var(--ink)}.btn-ghost:hover{border-color:var(--olive);color:var(--ink)}
+#result:focus{outline:none}#result h3{font-size:24px;margin-top:22px}.why{color:var(--ink-2);margin-top:10px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.two div{background:var(--panel-2);border-radius:12px;padding:16px}.two small{display:block;color:var(--muted);font-size:14px}.two b{font-size:20px;font-weight:600;display:block;margin-top:2px}.two em{font-style:normal;font-size:14px;color:var(--olive)}.two .late{color:var(--warn)}
+.facts{margin-top:20px}.facts>div{padding-block:12px;border-top:1px solid var(--line)}.facts dt{color:var(--muted);font-size:14px}.facts dd{font-size:15px}
+.meter{height:6px;border-radius:6px;background:var(--panel-2);margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--olive)}
+.flag{border:1px solid var(--warn);border-radius:12px;padding:14px 16px;margin-top:16px;font-size:15px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:14px 12px 14px 0;border-bottom:1px solid var(--line);font-weight:400}html[dir=rtl] :is(th,td){padding:14px 0 14px 12px}thead th{color:var(--muted);font-size:14px}tbody td{font-weight:600}
+.src{color:var(--muted);font-size:14px;margin-top:16px;max-width:80ch}.pen{display:grid;grid-template-columns:2fr 3fr;gap:24px;padding-block:14px;border-bottom:1px solid var(--line)}.pen dd{font-weight:500}
+.svc{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}.svc p{color:var(--ink-2);margin-top:6px}
+.cts{list-style:none;display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:20px}#privacy p{color:var(--ink-2);max-width:80ch;margin-bottom:14px;font-size:15px}#privacy h2{font-size:21px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px}
+@media (max-width:860px){nav{display:none}.lang{margin-inline-start:auto}.hero{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:36px}.intro{position:static}.svc{grid-template-columns:1fr}.card{padding:20px 16px}}
+@media (max-width:560px){.grid2,.grid3,.two,.pen{grid-template-columns:minmax(0,1fr)}.pen{gap:4px}.acts .btn,.grid3 .btn{width:100%}thead{display:none}tbody tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}tbody th,tbody td,html[dir=rtl] tbody :is(th,td){display:block;border:0;padding:2px 0}tbody td::before{color:var(--muted);font-weight:400;font-size:14px;margin-inline-end:8px}
+html[data-lang=ar] td[data-h="1"]::before{content:"تعيين المزود:"}html[data-lang=ar] td[data-h="2"]::before{content:"بدء التطبيق:"}html[data-lang=en] td[data-h="1"]::before{content:"Appoint by:"}html[data-lang=en] td[data-h="2"]::before{content:"Go live by:"}}
+@media print{header,footer,.intro,.acts,main>section,.skip{display:none!important}.hero{display:block}}
+
+</style>
+<style>.one{max-width:720px;margin-inline:auto;padding-block:48px}.one .card{margin-top:28px}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.err{color:var(--warn);margin-top:14px;min-height:1.7em}.bar .lang{margin-inline-start:auto}#out pre{white-space:pre-wrap;font:inherit;color:var(--ink-2);margin:12px 0 0}.pv{color:var(--muted);font-size:14px;margin-top:28px}.pv p{margin-top:10px}</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="/" aria-label="SAVANT"><svg viewBox="228 124 477.06 477.06" aria-hidden="true"><path fill="#F2F2EE" fill-rule="evenodd" d="M369.41 601.06H228l.47-477.06h181.44c6.14 102.39-21.29 193.22-61.36 284.21-3.4 10.35 11.76 16.94 16.61 7.03C435.32 272.06 560.05 191.46 705.06 124v259.39C583.4 433.14 364.07 423.16 369.41 601.06Z"/></svg><b>SAVANT</b></a><button class="lang" id="lang" type="button">English</button></div></header>
+<main class="wrap one">
+<h1><span data-l="ar">معلومات الضرائب والمحاسبة لشركتك</span><span data-l="en">Tax and accounting information for your company</span></h1>
+<p class="lead"><span data-l="ar">اختر ما يهمك، ونرسله لك مع إمكانية حجز استشارة مجانية مدتها 20 دقيقة. التسجيل اختياري، ويمكنك الإلغاء في أي وقت.</span><span data-l="en">Choose what interests you and we will send it, with the option to book a complimentary 20-minute consultation. Registration is voluntary and you can unsubscribe at any time.</span></p>
+<form id="f" class="card" novalidate>
+<div class="grid2"><div class="fld"><label for="company"><span data-l="ar">اسم الشركة</span><span data-l="en">Company name</span></label><input id="company" autocomplete="organization" maxlength="120"></div>
+<div class="fld"><label for="person"><span data-l="ar">اسمك</span><span data-l="en">Your name</span></label><input id="person" autocomplete="name" maxlength="80"></div>
+<div class="fld"><label for="email"><span data-l="ar">البريد الإلكتروني</span><span data-l="en">Email</span></label><input id="email" type="email" dir="ltr" autocomplete="email" maxlength="254"></div>
+<div class="fld"><label for="phone"><span data-l="ar">واتساب (اختياري)</span><span data-l="en">WhatsApp (optional)</span></label><input id="phone" type="tel" dir="ltr" autocomplete="tel" maxlength="20"></div></div>
+<fieldset><legend><span data-l="ar">المعلومات التي تريدها</span><span data-l="en">What you want to receive</span></legend><div class="opts"><label class="opt"><input type="checkbox" name="svc" value="Corporate Tax registration and compliance" data-ar="تسجيل ضريبة الشركات والالتزام بها"><span data-l="ar">تسجيل ضريبة الشركات والالتزام بها</span><span data-l="en">Corporate Tax registration and compliance</span></label><label class="opt"><input type="checkbox" name="svc" value="Late-registration penalty waiver eligibility" data-ar="تقييم أهلية الإعفاء من غرامة التأخر في التسجيل"><span data-l="ar">تقييم أهلية الإعفاء من غرامة التأخر في التسجيل</span><span data-l="en">Late-registration penalty waiver eligibility</span></label><label class="opt"><input type="checkbox" name="svc" value="VAT registration and consultancy" data-ar="تسجيل واستشارات القيمة المضافة"><span data-l="ar">تسجيل واستشارات القيمة المضافة</span><span data-l="en">VAT registration and consultancy</span></label><label class="opt"><input type="checkbox" name="svc" value="Accounting and financial reporting" data-ar="المحاسبة والتقارير المالية"><span data-l="ar">المحاسبة والتقارير المالية</span><span data-l="en">Accounting and financial reporting</span></label><label class="opt"><input type="checkbox" name="svc" value="Feasibility studies" data-ar="دراسات الجدوى"><span data-l="ar">دراسات الجدوى</span><span data-l="en">Feasibility studies</span></label><label class="opt"><input type="checkbox" name="svc" value="E-invoicing readiness" data-ar="جاهزية الفوترة الإلكترونية"><span data-l="ar">جاهزية الفوترة الإلكترونية</span><span data-l="en">E-invoicing readiness</span></label><label class="opt"><input type="checkbox" name="svc" value="Automation and AI solutions" data-ar="حلول الأتمتة والذكاء الاصطناعي"><span data-l="ar">حلول الأتمتة والذكاء الاصطناعي</span><span data-l="en">Automation and AI solutions</span></label></div></fieldset>
+<fieldset><legend><span data-l="ar">موافقتك (كل قناة على حدة)</span><span data-l="en">Your consent (each channel separately)</span></legend>
+<label class="opt consent"><input type="checkbox" id="cEmail"><span data-l="ar">أوافق على استلام معلومات وعروض SAVANT بالبريد الإلكتروني.</span><span data-l="en">I agree to receive SAVANT information and offers by email.</span></label>
+<label class="opt consent"><input type="checkbox" id="cWa"><span data-l="ar">أوافق على استلامها عبر واتساب.</span><span data-l="en">I agree to receive them by WhatsApp.</span></label></fieldset>
+<p class="err" id="err" role="alert"></p>
+<button class="btn btn-primary" type="submit"><span data-l="ar">جهّز طلب التسجيل</span><span data-l="en">Prepare my registration</span></button>
+</form>
+<section id="out" class="card" hidden tabindex="-1"><h3><span data-l="ar">راجع الطلب ثم أرسله بنفسك</span><span data-l="en">Review your request, then send it yourself</span></h3><pre id="txt"></pre><div class="act"><a class="btn btn-primary" id="mail"><span data-l="ar">أرسل بالبريد</span><span data-l="en">Send by email</span></a><a class="btn btn-ghost" id="wa" target="_blank" rel="noopener"><span data-l="ar">أرسل عبر واتساب</span><span data-l="en">Send by WhatsApp</span></a></div><p class="hint" style="margin-top:12px"><span data-l="ar">لا يكتمل التسجيل إلا بعد إرسال الرسالة.</span><span data-l="en">Registration is complete only after you send the message.</span></p></section>
+<div class="pv" id="privacy"><p><span data-l="ar">تعالج SAVANT for Accounting (رخصة أبوظبي CN-5704766) البيانات التي ترسلها إلينا: اسم الشركة والمسؤول والبريد ورقم الواتساب والخدمات المختارة. نستخدمها فقط لإرسال ما طلبته، ما دامت موافقتك قائمة. لا تخزّن هذه الصفحة بياناتك ولا ترسلها تلقائيًا، وتصلنا فقط عندما ترسلها بنفسك. لا نبيع بياناتك.</span><span data-l="en">SAVANT for Accounting (Abu Dhabi licence CN-5704766) processes the details you send us: company and contact names, email, WhatsApp number and chosen services. We use them only to send what you asked for, while your consent stands. This page does not store your details or send them automatically. They reach us only when you send them yourself. We do not sell your data.</span></p><p><span data-l="ar">للإلغاء أو الاطلاع على بياناتك أو تصحيحها أو حذفها: contact@vat.ad، أو أرسل «إيقاف» على واتساب +971 56 266 7020.</span><span data-l="en">To unsubscribe, or to see, correct or erase your data: contact@vat.ad, or send STOP on WhatsApp +971 56 266 7020.</span></p><p><span data-l="ar">SAVANT ليست وكيلًا ضريبيًا مسجلًا ولا مزود خدمة فوترة إلكترونية معتمدًا.</span><span data-l="en">SAVANT is not a registered tax agent or an accredited e-invoicing service provider.</span></p></div>
+</main>
+<script>
+(function(){var d=document,r=d.documentElement,$=function(i){return d.getElementById(i)};
+function T(a,e){return r.dataset.lang==='ar'?a:e}
+$('lang').onclick=function(){var en=r.dataset.lang==='ar';r.dataset.lang=r.lang=en?'en':'ar';r.dir=en?'ltr':'rtl';this.textContent=en?'العربية':'English';$('out').hidden=true;$('err').textContent=''};
+$('f').oninput=function(){$('out').hidden=true};
+$('f').onsubmit=function(ev){ev.preventDefault();$('err').textContent='';$('out').hidden=true;
+d.querySelectorAll('[aria-invalid]').forEach(function(x){x.removeAttribute('aria-invalid')});
+function bad(m,el){$('err').textContent=m;el.setAttribute('aria-invalid','true');el.focus()}
+var c=$('company').value.trim(),p=$('person').value.trim(),e=$('email').value.trim(),w=$('phone').value.trim(),ce=$('cEmail').checked,cw=$('cWa').checked;
+if(!c)return bad(T('اكتب اسم الشركة.','Enter the company name.'),$('company'));
+if(!p)return bad(T('اكتب اسمك.','Enter your name.'),$('person'));
+if(!ce&&!cw)return bad(T('اختر قناة واحدة على الأقل.','Choose at least one channel.'),$('cEmail'));
+if((ce||e)&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e))return bad(T('اكتب بريدًا صحيحًا.','Enter a valid email.'),$('email'));
+if((cw||w)&&w.replace(/\D/g,'').length<9)return bad(T('اكتب رقم واتساب صحيحًا.','Enter a valid WhatsApp number.'),$('phone'));
+var s=[].slice.call(d.querySelectorAll('[name=svc]:checked'));
+if(!s.length)return bad(T('اختر موضوعًا واحدًا على الأقل.','Choose at least one topic.'),d.querySelector('[name=svc]'));
+var y=T('نعم','Yes'),n=T('لا','No'),t=[T('طلب تسجيل لاستلام معلومات SAVANT','Registration to receive SAVANT information'),
+T('الشركة: ','Company: ')+c,T('الاسم: ','Name: ')+p,T('البريد: ','Email: ')+(e||'-'),T('واتساب: ','WhatsApp: ')+(w||'-'),
+T('المواضيع: ','Topics: ')+s.map(function(x){return T(x.dataset.ar,x.value)}).join(T('، ',', ')),
+T('أوافق على البريد الإلكتروني: ','I agree to email: ')+(ce?y:n),T('أوافق على واتساب: ','I agree to WhatsApp: ')+(cw?y:n),
+T('التاريخ: ','Date: ')+new Date().toISOString().slice(0,10),T('نموذج الموافقة: ','Consent form: ')+'register-v1'].join('\n');
+$('txt').textContent=t;
+$('mail').href='mailto:contact@vat.ad?subject='+encodeURIComponent(T('تسجيل لاستلام معلومات SAVANT','Register for SAVANT information'))+'&body='+encodeURIComponent(t);
+$('wa').href='https://wa.me/971562667020?text='+encodeURIComponent(t);
+$('out').hidden=false;$('out').focus()};
+})();
+</script>
+</body></html>
